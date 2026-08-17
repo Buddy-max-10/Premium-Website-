@@ -1,0 +1,6 @@
+{
+  "name": "dot. Landing Page",
+  "description": "A minimalist landing page for dot. featuring quiet daily messaging, retro nokia screen typography, and ambient video.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
