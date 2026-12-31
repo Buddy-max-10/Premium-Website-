@@ -1,6 +1,6 @@
 {
-  "name": "dot. Landing Page",
-  "description": "A minimalist landing page for dot. featuring quiet daily messaging, retro nokia screen typography, and ambient video.",
+  "name": "Buddy AI Agent Landing Page",
+  "description": "A bright landing page for Buddy, an AI agent that helps with research, writing, planning, and everyday tasks.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

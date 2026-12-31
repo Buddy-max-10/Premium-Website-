@@ -76,23 +76,23 @@ serviceItems.forEach((item) => {
 });
 
 const projects = {
-  onda: {
-    title: "Onda",
-    category: "Brand identity · Packaging",
-    description: "A sun-soaked identity for a daily skincare ritual. We built Onda around the idea that small moments can feel like a main-character moment, then carried that feeling through every bottle, label, and launch asset.",
-    tags: ["Strategy", "Art direction", "Packaging"]
+  research: {
+    title: "Research",
+    category: "Find · Synthesize · Summarize",
+    description: "Buddy can turn a question, a folder of notes, or a messy brief into a clear set of insights. You stay in control of the final call.",
+    tags: ["Research", "Summaries", "Insights"]
   },
-  noma: {
-    title: "Noma",
-    category: "Strategy · Digital · Campaign",
-    description: "Noma makes coffee for people who take their time. A warm, rhythmic brand world and a playful digital experience turned a neighborhood roaster into a destination worth slowing down for.",
-    tags: ["Positioning", "Web design", "Campaign"]
+  writing: {
+    title: "Writing",
+    category: "Draft · Edit · Polish",
+    description: "Start with a rough thought and leave with something clear and polished. Buddy helps shape the draft while keeping your voice intact.",
+    tags: ["Drafting", "Editing", "Tone"]
   },
-  forma: {
-    title: "Forma",
-    category: "Brand identity · Digital experience",
-    description: "Forma creates spaces for big ideas. We gave the architecture practice a flexible identity and a digital home that lets its work breathe—bold geometry, honest materials, and room to explore.",
-    tags: ["Identity", "Digital design", "Development"]
+  automation: {
+    title: "Automation",
+    category: "Plan · Execute · Follow up",
+    description: "Turn repetitive workflows into a clear, reliable rhythm. Buddy helps with the plan, the next step, and the follow-up.",
+    tags: ["Planning", "Workflows", "Follow-ups"]
   }
 };
 
